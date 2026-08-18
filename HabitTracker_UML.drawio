@@ -1,0 +1,62 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="xV0N1vxmw5jU9cbMSzuj">
+    <mxGraphModel dx="803" dy="1583" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MoNhFJaJjjWThNZI40h_-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="290" width="290" x="280" y="-1140" as="geometry" />
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="add_habit()&lt;br&gt;remove_habit()&lt;br&gt;find_habit()&lt;div&gt;edit_habit()&lt;br&gt;mark_habit_done()&lt;br&gt;save_to_file()&lt;br&gt;load_from_file()&lt;br&gt;show_all()&lt;div&gt;&lt;div&gt;show_habits_by_periodicity()&lt;/div&gt;&lt;div&gt;show_most_completed_habits()&lt;/div&gt;&lt;div&gt;show_longest_streak_all()&lt;/div&gt;&lt;div&gt;show_longest_streak_for_habit()&lt;/div&gt;&lt;div&gt;show_completed_habits()&lt;/div&gt;&lt;div&gt;create_default_habits()&lt;/div&gt;&lt;div&gt;create_sample_data()&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="440" width="290" x="280" y="-480" as="geometry" />
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-6" edge="1" parent="1" source="MoNhFJaJjjWThNZI40h_-16" style="endArrow=none;html=1;rounded=0;strokeWidth=5;endFill=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="MoNhFJaJjjWThNZI40h_-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="424.5" y="-480" />
+            </Array>
+            <mxPoint x="424.5" y="-480" as="sourcePoint" />
+            <mxPoint x="425" y="-630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-7" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Habit" vertex="1">
+          <mxGeometry height="118" width="290" x="280" y="-1140" as="geometry" />
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-8" parent="MoNhFJaJjjWThNZI40h_-7" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;name&lt;/div&gt;&lt;div&gt;periodicity&lt;/div&gt;&lt;div&gt;created_at&lt;/div&gt;&lt;div&gt;completed_dates&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="290" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-9" parent="MoNhFJaJjjWThNZI40h_-7" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="290" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-10" parent="1" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;mark_done()&lt;/div&gt;&lt;div&gt;get_streak()&lt;/div&gt;&lt;div&gt;to_dict()&lt;/div&gt;&lt;div&gt;&lt;b&gt;from_dict()&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;__str__()&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="290" x="280" y="-1010" as="geometry" />
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-11" parent="1" style="html=1;whiteSpace=wrap;" value="HabitTracker&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="290" x="280" y="-480" as="geometry" />
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-12" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="habits" vertex="1">
+          <mxGeometry height="390" width="290" x="280" y="-430" as="geometry" />
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-17" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=5;endFill=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="MoNhFJaJjjWThNZI40h_-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="424.5" y="-480" as="sourcePoint" />
+            <mxPoint x="425" y="-850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="395" y="-520" as="geometry" />
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;1&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="-530" as="geometry" />
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;font style=&quot;font-size: 36px;&quot;&gt;*&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="-830" as="geometry" />
+        </mxCell>
+        <mxCell id="MoNhFJaJjjWThNZI40h_-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;rotation=-90;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;contains&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="370" y="-700" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
